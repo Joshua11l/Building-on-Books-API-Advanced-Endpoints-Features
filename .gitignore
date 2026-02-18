@@ -1,0 +1,11 @@
+# IDE
+.idea/
+
+# Claude
+.claude/
+
+# Maven build output
+target/
+
+# OS files
+.DS_Store
